@@ -1,3 +1,3 @@
 * [[Home]]
 * [[Android Apps]]
-  * [[KidSpark]]
+  * [[KidSpark|app]]
