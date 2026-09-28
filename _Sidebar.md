@@ -1,4 +1,3 @@
 * [[Home]]
 * [[Android Apps]]
-  * [[KidSpark]]
-    * [[Privacy Policy]]
+  * [[Android Apps/KidSpark|KidSpark]]
